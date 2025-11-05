@@ -1,13 +1,6 @@
-# Python
 __pycache__/
 *.pyc
-
-# venv
 .venv/
-
-# Streamlit & results
 .streamlit/
 results/
-
-# macOS
 .DS_Store
